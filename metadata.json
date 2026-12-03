@@ -1,0 +1,6 @@
+{
+  "name": "FreshStock – Goods Expiry Manager",
+  "description": "نظام ذكي متكامل لإدارة المنتجات والمخزون ومراقبة تواريخ انتهاء الصلاحية وتنبيهات الدفعات.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
